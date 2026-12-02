@@ -55,7 +55,7 @@ scripts can be run standalone or via the API.
 
 **Requirements:**
 - Linux (Ubuntu 20 . 04+)
-- Python 3.8+
+- Python 3.9+
 - bash
 
 **Install dependencies:**
